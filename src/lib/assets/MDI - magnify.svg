@@ -1,0 +1,7 @@
+<svg id="MDI_magnify" data-name="MDI / magnify" xmlns="http://www.w3.org/2000/svg" width="21.266" height="21.266" viewBox="0 0 21.266 21.266">
+  <g id="Boundary" fill="#a5afb4" stroke="rgba(0,0,0,0)" stroke-width="1" opacity="0">
+    <rect width="21.266" height="21.266" stroke="none"/>
+    <rect x="0.5" y="0.5" width="20.266" height="20.266" fill="none"/>
+  </g>
+  <path id="Path_magnify" data-name="Path / magnify" d="M8.76,3a5.763,5.763,0,0,1,4.377,9.508l.239.239h.7l4.43,4.43-1.329,1.329-4.43-4.43v-.7l-.239-.239A5.761,5.761,0,1,1,8.76,3m0,1.772A3.987,3.987,0,1,0,12.747,8.76,3.971,3.971,0,0,0,8.76,4.772Z" transform="translate(-0.342 -0.342)" fill="#a5afb4"/>
+</svg>
